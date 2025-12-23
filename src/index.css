@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Lato:wght@400;700&display=swap');
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+:root {
+  --main-color: #1abc9c;
+  --secondary-color: #2c3e50;
+}
+
+body {
+  font-family: "Lato", sans-serif;
+  margin: 0;
+  padding-top: 100px; 
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Montserrat", sans-serif;
+}
+
+.bg-main {
+  background-color: var(--main-color) !important;
+}
+
+.text-main {
+  color: var(--main-color) !important;
+}
+
+.bg-secondary-custom {
+  background-color: var(--secondary-color) !important;
+}
+
+.text-secondary-custom {
+  color: var(--secondary-color) !important;
+}
+
+               /* Star Divider */
+.star-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.star-divider .line {
+  width: 80px;
+  height: 4px;
+  background-color: currentColor;
+}
+
+.star-divider i {
+  margin: 0 1rem;
+}
+
+              /* Navbar */
+nav .nav-link {
+  transition: background-color 0.3s, color 0.3s;
+}
+
+nav .nav-link.active {
+  background-color: var(--main-color) !important;
+  border-radius: 8px;
+}
+
+                /* Portfolio */
+.portfolio-item {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.portfolio-item .layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(26, 188, 156, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+
+.portfolio-item:hover .layer {
+  opacity: 1;
+}
+
+.portfolio-item .layer i {
+  color: white;
+  font-size: 80px;
+}
+
+                      /* Contact Form */
+.form-control:focus {
+  box-shadow: none !important;
+  border-color: var(--main-color) !important;
+}
+
+.form-floating label {
+  transition: all 0.3s ease-in-out;
+  color: var(--main-color) !important;
+  transform: translateY(30px);
+  opacity: 0;
+  z-index: -1;
+}
+
+.form-floating label.show {
+  transform: translateY(0);
+  opacity: 1;
+  z-index: 1;
+}
+
+.form-control {
+  border: none !important;
+  border-bottom: 1px solid #dee2e6 !important;
+  padding-left: 0 !important;
+}
+
+                   /* Footer */
+footer {
+  background-color: var(--secondary-color);
+  color: white;
+}
+
+.footer-bottom {
+  background-color: #1a252f;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  border: 1px solid white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.social-icon:hover {
+  color: white;
+}
